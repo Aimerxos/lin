@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林博文 - 个人主页</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="background-animation">
+    <div class="floating-circle circle-1"></div>
+    <div class="floating-circle circle-2"></div>
+    <div class="floating-circle circle-3"></div>
+    <div class="floating-circle circle-4"></div>
+</div>
+
+<header>
+    <h1 class="animate-title">欢迎来到我的主页</h1>
+    <nav class="nav-links">
+        <a href="#about" class="nav-link">关于我</a>
+        <a href="#skills" class="nav-link">技能</a>
+        <a href="#contact" class="nav-link">联系</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="avatar-wrapper">
+        <img src="images/avatar.jpg" class="avatar" id="avatar">
+        <div class="avatar-glow"></div>
+    </div>
+
+    <h2 id="name" class="animate-name">林博文</h2>
+
+    <p class="intro-text">
+        湖北文理学院本科毕业，物联网工程专业。<br>
+        <span class="highlight">Python / Django</span> 开发工程师。
+    </p>
+
+    <div class="info-tags">
+        <span class="tag">🎓 GPA 3.46/4</span>
+        <span class="tag">💻 全栈开发</span>
+        <span class="tag">🚀 AI 工程师</span>
+    </div>
+
+    <div class="button-group">
+        <button id="helloBtn" class="btn btn-primary">
+            <span class="btn-icon">👋</span>
+            <span class="btn-text">点击认识我</span>
+        </button>
+
+        <button id="changeColor" class="btn btn-secondary">
+            <span class="btn-icon">🎨</span>
+            <span class="btn-text">切换主题</span>
+        </button>
+
+        <button id="detailBtn" class="btn btn-accent">
+            <span class="btn-icon">📄</span>
+            <span class="btn-text">查看详情</span>
+        </button>
+    </div>
+
+    <div id="message" class="message"></div>
+
+</div>
+
+<div class="sections">
+    <section id="about" class="section">
+        <h3 class="section-title">关于我</h3>
+        <p class="section-content">
+            我是一名22岁的应届毕业生，毕业于湖北文理学院物联网工程专业。
+            热爱编程，擅长Go、Python、Java等多种编程语言，有丰富的全栈开发经验。
+            对AI技术和深度学习有浓厚兴趣，致力于开发高质量的应用程序。
+        </p>
+    </section>
+
+    <section id="skills" class="section">
+        <h3 class="section-title">核心技能</h3>
+        <div class="skill-preview">
+            <div class="skill-item">
+                <span class="skill-name">Go</span>
+                <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+            </div>
+            <div class="skill-item">
+                <span class="skill-name">Python</span>
+                <div class="skill-bar"><div class="skill-progress" data-width="88%"></div></div>
+            </div>
+            <div class="skill-item">
+                <span class="skill-name">C/C++</span>
+                <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+            </div>
+            <div class="skill-item">
+                <span class="skill-name">Java</span>
+                <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h3 class="section-title">联系方式</h3>
+        <div class="contact-links">
+            <a href="mailto:linbowen63@gmail.com" class="contact-link">
+                <span class="contact-icon">📧</span>
+                linbowen63@gmail.com
+            </a>
+            <a href="tel:19092446270" class="contact-link">
+                <span class="contact-icon">📱</span>
+                19092446270
+            </a>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 林博文. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
